@@ -901,7 +901,7 @@
     "eslint-import-resolver-webpack": "~0.13.10",
     "eslint-plugin-import": "~2.31.0",
     "prettier": "~3.4.2",
-    "webpack": "~5.97.1",
+    "webpack": "~5.106.2",
     "webpack-cli": "~6.0.1"
   },
   "extensionDependencies": [
